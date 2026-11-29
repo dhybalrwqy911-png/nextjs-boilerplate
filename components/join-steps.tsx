@@ -15,7 +15,7 @@ export function JoinSteps() {
         <div className="flex flex-wrap items-center justify-between gap-x-3">
           <h2 id="join-steps-title" className="text-lg font-bold sm:text-xl">خطوات التفعيل</h2>
           <Link href="/join/activation" className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-border px-3 text-sm font-bold text-accent hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
-            شرح التفعيل بالصور <ArrowIcon className="size-4" />
+            شرح التفعيل <ArrowIcon className="size-4" />
           </Link>
         </div>
         <ol className="mt-2 divide-y divide-border/70 xl:mt-5 xl:grid xl:grid-cols-3 xl:gap-4 xl:divide-y-0">

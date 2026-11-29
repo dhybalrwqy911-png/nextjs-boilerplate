@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { ChatIcon, ShieldIcon } from "@/components/icons";
 import { PageShell } from "@/components/page-shell";
 import { DISCORD_URL } from "@/lib/site";
-import botScreenshot from "@/public/images/activation-bot.webp";
 
 export const metadata: Metadata = {
   title: "شرح التفعيل",
@@ -60,15 +58,15 @@ export default function ActivationPage() {
 
           <section aria-labelledby="activation-bot" className="section-card rounded-2xl border border-border bg-surface p-4 sm:p-6">
             <h2 id="activation-bot" className="text-lg font-bold sm:text-xl">بوت التفعيل في ديسكورد</h2>
-            <figure className="mt-3">
-              <Image
-                src={botScreenshot}
-                alt="رسالة بوت عرب ريفورجر في ديسكورد، ويظهر أسفلها الزر الأخضر «تفعيل حسابي»"
-                sizes="(min-width: 1536px) 640px, (min-width: 1024px) 44vw, 100vw"
-                className="h-auto w-full rounded-xl border border-border/70"
-              />
-              <figcaption className="mt-2 text-sm leading-6 text-muted">أدخل الرمز بعد الضغط على زر «تفعيل حسابي» فقط، ولا تنشره في أي قناة.</figcaption>
-            </figure>
+            <div className="mt-3 rounded-xl border border-border/70 border-s-4 border-s-emerald-500 bg-background p-4 sm:p-5">
+              <p className="text-sm font-bold text-emerald-300">توضيح لزر البوت داخل ديسكورد</p>
+              <p className="mt-2 text-xl font-bold leading-snug text-foreground sm:text-2xl">ضع الرقم الظاهر لك بالشاشة</p>
+              <p className="mt-2 text-base leading-7 text-muted">اضغط الزر الأخضر في البوت، ثم الصق رقم التفعيل اللي ظهر لك داخل اللعبة.</p>
+              <span className="mt-4 inline-flex min-h-11 items-center gap-2 rounded-lg bg-emerald-700 px-4 py-2 text-base font-bold text-white">
+                <ShieldIcon className="size-5 shrink-0" /> تفعيل حسابي
+              </span>
+            </div>
+            <p className="mt-2 text-sm leading-6 text-muted">استخدم الرقم في بوت التفعيل فقط، ولا تنشره في أي قناة.</p>
             <div className="mt-4 flex flex-wrap gap-2">
               {DISCORD_URL && (
                 <a href={DISCORD_URL} className={`inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-accent px-4 py-2 text-sm font-bold text-accent-foreground hover:bg-foreground ${focus}`}>
