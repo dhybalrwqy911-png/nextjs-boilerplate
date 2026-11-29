@@ -19,10 +19,10 @@ async function getMemberCount() {
   }
 }
 
-export async function DiscordMemberCount() {
+export async function DiscordMemberCount({ showFallback = false }: { showFallback?: boolean }) {
   const count = await getMemberCount();
 
-  if (count === null) return null;
+  if (count === null) return showFallback ? <span className="text-sm text-muted">مجتمع ديسكورد</span> : null;
 
   return (
     <p className="flex items-center gap-2 text-sm text-muted">

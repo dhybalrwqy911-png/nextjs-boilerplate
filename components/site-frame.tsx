@@ -12,13 +12,13 @@ type SiteFrameProps = {
 
 export function SiteFrame({ children, header, footer }: SiteFrameProps) {
   const pathname = usePathname();
-  const landing = pathname === "/";
+  const hideWatermark = pathname === "/" || pathname === "/store";
 
   return (
-    <div className={landing ? "bg-background" : "site-frame flex min-h-svh flex-col data-[section-theme=store]:before:hidden"} data-section-theme={sectionTheme(pathname)}>
-      {!landing && header}
+    <div className={`site-frame flex min-h-svh flex-col ${hideWatermark ? "before:hidden" : ""}`} data-section-theme={sectionTheme(pathname)}>
+      {header}
       <main id="main" className="min-w-0 break-words xl:flex-1">{children}</main>
-      {!landing && pathname !== "/store" && footer}
+      {pathname !== "/store" && footer}
     </div>
   );
 }

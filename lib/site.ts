@@ -13,7 +13,9 @@ export const worldNavigation = [
   { href: "/join/activation", label: "شرح التفعيل" },
 ];
 
-export const navItems = [...communityNavigation, ...worldNavigation];
+export const homeNavigation = { href: "/", label: "الرئيسية" };
+
+export const navItems = [homeNavigation, ...communityNavigation, ...worldNavigation];
 
 export function isActivePath(pathname: string, href: string) {
   if (href === "/") return pathname === "/";

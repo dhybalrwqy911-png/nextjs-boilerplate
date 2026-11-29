@@ -3,12 +3,12 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { communityNavigation, isActivePath, navItems, worldNavigation } from "@/lib/site";
+import { communityNavigation, homeNavigation, isActivePath, navItems, worldNavigation } from "@/lib/site";
 import { ArrowIcon, CloseIcon, MenuIcon } from "./icons";
 import { Logo } from "./logo";
 
 const mobileGroups = [
-  { title: "المجتمع", links: [...communityNavigation, { href: "/about", label: "عن المجتمع" }] },
+  { title: "المجتمع", links: [homeNavigation, ...communityNavigation, { href: "/about", label: "عن المجتمع" }] },
   {
     title: "داخل اللعبة",
     links: [
@@ -65,7 +65,7 @@ export function SiteHeader() {
       className="fixed inset-x-0 top-0 z-50 border-b border-border bg-background"
     >
       <div className="mx-auto flex h-16 max-w-7xl sm:h-18 items-center justify-between gap-3 px-4 md:px-8 xl:max-w-[104rem] xl:px-10 2xl:px-12">
-        <Link href="/explore" onClick={closeMobileMenu} aria-label="ARAB REFORGER - استكشف الموقع" className={`min-w-0 rounded-sm ${focus}`}>
+        <Link href="/" onClick={closeMobileMenu} aria-label="ARAB REFORGER - الرئيسية" className={`min-w-0 rounded-sm ${focus}`}>
           <Logo />
         </Link>
 
