@@ -66,7 +66,7 @@ export function SiteHeader() {
     >
       <div className="mx-auto flex h-16 max-w-7xl sm:h-18 items-center justify-between gap-3 px-4 md:px-8 xl:max-w-[104rem] xl:px-10 2xl:px-12">
         <Link href="/" onClick={closeMobileMenu} aria-label="ARAB REFORGER - الرئيسية" className={`min-w-0 rounded-sm ${focus}`}>
-          <Logo />
+          <Logo showMark={pathname !== "/"} />
         </Link>
 
         <nav aria-label="القائمة الرئيسية" className="hidden xl:block">
