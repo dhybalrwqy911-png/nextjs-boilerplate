@@ -6,13 +6,13 @@ import { DISCORD_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "شرح التفعيل",
-  description: "من البحث عن سيرفر عرب ريفورجر داخل اللعبة إلى إدخال رمز التفعيل في ديسكورد وإكمال المقابلة.",
+  description: "من البحث عن سيرفر ARAB REFORGER داخل اللعبة إلى إدخال رمز التفعيل في ديسكورد وإكمال المقابلة.",
 };
 
 const steps = [
   {
-    title: "ابحث عن سيرفر عرب ريفورجر",
-    description: "افتح قائمة السيرفرات في Arma Reforger، واكتب «عرب ريفورجر» في شريط البحث، ثم اختر السيرفر وادخل عليه.",
+    title: "ابحث عن سيرفر ARAB REFORGER",
+    description: "افتح قائمة السيرفرات في Arma Reforger، واكتب «ARAB REFORGER» في شريط البحث، ثم اختر السيرفر وادخل عليه.",
   },
   {
     title: "حمّل المودات وانسخ رمز التفعيل",
@@ -20,7 +20,7 @@ const steps = [
   },
   {
     title: "أدخل الرمز في بوت التفعيل",
-    description: "في ديسكورد عرب ريفورجر، افتح قسم التفعيل واضغط زر «تفعيل حسابي» في رسالة البوت، ثم الصق الرقم وأرسل الطلب للإدارة.",
+    description: "في ديسكورد ARAB REFORGER، افتح قسم التفعيل واضغط زر «تفعيل حسابي» في رسالة البوت، ثم الصق الرقم وأرسل الطلب للإدارة.",
   },
   {
     title: "ادخل روم التفعيل وأكمل المقابلة",
@@ -34,7 +34,7 @@ export default function ActivationPage() {
   return (
     <PageShell
       title="شرح تفعيل حسابك"
-      description="ابدأ من داخل اللعبة، وأكمل طلب التفعيل والمقابلة في ديسكورد عرب ريفورجر."
+      description="ابدأ من داخل اللعبة، وأكمل طلب التفعيل والمقابلة في ديسكورد ARAB REFORGER."
       parent={{ href: "/join", label: "دليل الانضمام" }}
     >
       <div className="mx-auto max-w-7xl px-4 py-5 md:px-8 md:py-8 xl:max-w-[94rem] xl:px-10">
