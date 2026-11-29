@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ChatIcon, ShieldIcon } from "@/components/icons";
+import { ActivationIcon, ChatIcon, ShieldIcon } from "@/components/icons";
 import { PageShell } from "@/components/page-shell";
 import { DISCORD_URL } from "@/lib/site";
 
@@ -63,7 +63,7 @@ export default function ActivationPage() {
               <p className="mt-2 text-xl font-bold leading-snug text-foreground sm:text-2xl">ضع الرقم الظاهر لك بالشاشة</p>
               <p className="mt-2 text-base leading-7 text-muted">اضغط الزر الأخضر في البوت، ثم الصق رقم التفعيل اللي ظهر لك داخل اللعبة.</p>
               <span className="mt-4 inline-flex min-h-11 items-center gap-2 rounded-lg bg-emerald-700 px-4 py-2 text-base font-bold text-white">
-                <ShieldIcon className="size-5 shrink-0" /> تفعيل حسابي
+                <ActivationIcon className="size-5 shrink-0" /> تفعيل حسابي
               </span>
             </div>
             <p className="mt-2 text-sm leading-6 text-muted">استخدم الرقم في بوت التفعيل فقط، ولا تنشره في أي قناة.</p>

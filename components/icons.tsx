@@ -38,6 +38,10 @@ export const ArrowIcon = (p: IconProps) => (
   </Base>
 );
 
+export const ActivationIcon = ({ className }: { className?: string }) => (
+  <span aria-hidden="true" className={`inline-grid place-items-center text-base leading-none ${className ?? ""}`}>🪪</span>
+);
+
 export const ShieldIcon = (p: IconProps) => (
   <Base {...p}>
     <path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z" />

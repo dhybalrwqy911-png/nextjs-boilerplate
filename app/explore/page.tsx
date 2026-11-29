@@ -3,7 +3,7 @@ import Link from "next/link";
 import { DiscordMemberCount } from "@/components/discord-member-count";
 import {
   ArrowIcon, BookIcon, BriefcaseIcon, BuildingIcon, ChatIcon, ClockIcon,
-  MapPinIcon, PackageIcon, UsersIcon,
+  MapPinIcon, ActivationIcon, UsersIcon,
 } from "@/components/icons";
 import { getAnnouncements } from "@/lib/announcement-content";
 
@@ -13,7 +13,7 @@ const destinations = [
   { href: "/jobs", label: "الوظائف والاقتصاد", description: "المهن والتجارة", Icon: BriefcaseIcon },
   { href: "/map", label: "خريطة المدينة", description: "المواقع والمرافق", Icon: MapPinIcon },
   { href: "/faq", label: "الأسئلة الشائعة", description: "التفعيل والبلاغات والعقوبات", Icon: ChatIcon },
-  { href: "/store", label: "المتجر", description: "قريباً", Icon: PackageIcon },
+  { href: "/join/activation", label: "شرح التفعيل", description: "رمز اللعبة ومقابلة ديسكورد", Icon: ActivationIcon },
 ];
 
 const focus = "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
@@ -76,7 +76,7 @@ export default function Explore() {
               <li key={href} className="min-w-0">
                 <Link href={href} className={`group flex h-full flex-col rounded-xl border border-border/75 bg-surface px-3 py-2.5 transition-colors hover:border-accent sm:p-4 xl:grid xl:min-h-24 xl:grid-cols-[auto_minmax(0,1fr)] xl:content-center xl:items-center xl:gap-x-3 xl:gap-y-1 xl:p-4 2xl:p-5 ${focus}`}>
                   <span className="mb-1.5 flex items-center justify-between gap-2 text-accent xl:row-span-2 xl:mb-0 xl:size-10 xl:justify-center xl:rounded-lg xl:bg-accent/10">
-                    <Icon aria-hidden="true" className="size-5" />
+                    <Icon className="size-5" />
                     <ArrowIcon aria-hidden="true" className="size-4 opacity-70 xl:hidden" />
                   </span>
                   <span className="text-sm font-bold leading-5 group-hover:text-accent xl:text-base">{label}</span>

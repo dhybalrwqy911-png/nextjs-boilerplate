@@ -10,7 +10,7 @@ export const communityNavigation = [
 export const worldNavigation = [
   { href: "/roleplay", label: "عالم الرول بلاي" },
   { href: "/departments", label: "القطاعات الحكومية" },
-  { href: "/store", label: "المتجر" },
+  { href: "/join/activation", label: "شرح التفعيل" },
 ];
 
 export const navItems = [...communityNavigation, ...worldNavigation];

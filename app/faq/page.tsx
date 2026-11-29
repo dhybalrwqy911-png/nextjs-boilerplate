@@ -17,7 +17,7 @@ const questions = [
   },
   {
     id: "activation",
-    emoji: "🎫",
+    emoji: "🪪",
     question: "كيف أنضم للسيرفر وأفعّل حسابي؟",
     answer: "ابحث عن ARAB REFORGER داخل اللعبة وحمّل المودات حتى يظهر رمز التفعيل. أدخل الرمز في البوت الرسمي بديسكورد، ثم أكمل المقابلة في روم التفعيل.",
     links: [{ href: "/join/activation", label: "شرح التفعيل" }],
